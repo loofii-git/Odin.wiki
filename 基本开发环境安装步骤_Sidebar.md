@@ -1,1 +1,1 @@
-基本开发环境安装步骤[基本开发环境安装步骤](https://github.com/loofii-git/Odin/wiki/%E5%9F%BA%E6%9C%AC%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85%E6%AD%A5%E9%AA%A4)
+[基本开发环境安装步骤](https://github.com/loofii-git/Odin/wiki/%E5%9F%BA%E6%9C%AC%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85%E6%AD%A5%E9%AA%A4)

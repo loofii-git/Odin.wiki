@@ -1,11 +1,14 @@
 ## 安装
-此处提供两个方法哈：
+
+**（如果你一直跟随着本教程的话，其实你已经安装了Redis拓展包[参考[安装laravel Dingo]](https://github.com/loofii-git/Odin/wiki/%E5%9F%BA%E6%9C%AC%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85%E6%AD%A5%E9%AA%A4#%E5%AE%89%E8%A3%85laravel-dingo)，可以跳过本安装教程）**
+
+如果没有安装，这里提供两个方法供使用：
 
  1. 参考[Laravel 5.7中文文档/Redis](https://laravel-china.org/docs/laravel/5.7/redis/2293)
 
  2. 在`/home/wwwroot/odin.com/odin/composer.json`中`require`添加`"predis/predis": "^1.1"`然后：`composer update`
 
-**（如果你一直跟随着本教程的话，其实你已经安装了Redis拓展包[参考[安装laravel Dingo]](https://github.com/loofii-git/Odin/wiki/%E5%9F%BA%E6%9C%AC%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85%E6%AD%A5%E9%AA%A4#%E5%AE%89%E8%A3%85laravel-dingo)，可以跳过本安装教程）**
+
 
 ## 配置
 基本使用的可以情况下可用如下配置（/home/wwwroot/odin.com/odin/config/database.php）：
@@ -25,6 +28,13 @@
             'database' => env('REDIS_CACHE_DB', 1),
         ],
     ],
+
+当然，这里是基础配置，如果在.env中定义了变量，就要在.env中修改配置：
+
+    REDIS_HOST=127.0.0.1
+    REDIS_PASSWORD=null
+    REDIS_PORT=6379
+
 当然，更高级的使用，就请参考[官方文档](https://laravel-china.org/docs/laravel/5.7/redis/2293#predis)吧，这里只提供一个可以快速入门的通路。
 
 ## 使用测试

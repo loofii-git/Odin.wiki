@@ -8,3 +8,6 @@
  3. [Laravel常用类包的基本使用](https://github.com/loofii-git/Odin/wiki/(P)Redis%E5%9F%BA%E6%9C%AC%E4%BD%BF%E7%94%A8%EF%BC%88Laravel%E4%B8%8B%EF%BC%89)
 		 
 	3.1. [Predis安装与使用](https://github.com/loofii-git/Odin/wiki/(P)Redis%E5%9F%BA%E6%9C%AC%E4%BD%BF%E7%94%A8%EF%BC%88Laravel%E4%B8%8B%EF%BC%89)
+
+ 4. [常见错误码查询](https://github.com/loofii-git/Odin/wiki/%E9%94%99%E8%AF%AF%E7%A0%81%E6%B1%87%E6%80%BB)
+

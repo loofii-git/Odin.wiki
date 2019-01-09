@@ -116,3 +116,5 @@
 	$list = Redis::LRANGE('testList',0,-1);//$list 输出为：2 1 3
 
 **当然，这里并不可能将所有方法全部列出来，可以参考[Redis 命令参考](http://redisdoc.com/)，这里有更为具体和详细的使用方法。**
+
+**方法返回值可以查看[菜鸟教程](http://www.runoob.com/redis)**

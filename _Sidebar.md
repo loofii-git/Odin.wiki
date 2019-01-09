@@ -4,5 +4,5 @@
 
 3 [Laravel常用类包的基本使用](https://github.com/loofii-git/Odin/wiki/(P)Redis%E5%9F%BA%E6%9C%AC%E4%BD%BF%E7%94%A8%EF%BC%88Laravel%E4%B8%8B%EF%BC%89)
 
-3.1 [Predis包的安装与基本使用](https://github.com/loofii-git/Odin/wiki/(P)Redis%E5%9F%BA%E6%9C%AC%E4%BD%BF%E7%94%A8%EF%BC%88Laravel%E4%B8%8B%EF%BC%89)
+   3.1 [Predis包的安装与基本使用](https://github.com/loofii-git/Odin/wiki/(P)Redis%E5%9F%BA%E6%9C%AC%E4%BD%BF%E7%94%A8%EF%BC%88Laravel%E4%B8%8B%EF%BC%89)
 

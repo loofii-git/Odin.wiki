@@ -105,3 +105,41 @@
     [root@localhost ~]# service redis start
     [root@localhost ~]# service redis restart
     [root@localhost ~]# service redis stop
+
+**13. 远程访问**
+
+在/etc/redis.conf文件中修改：
+
+    ################################## NETWORK #####################################
+    
+    # By default, if no "bind" configuration directive is specified, Redis listens
+    # for connections from all the network interfaces available on the server.
+    # It is possible to listen to just one or multiple selected interfaces using
+    # the "bind" configuration directive, followed by one or more IP addresses.
+    #
+    # Examples:
+    #
+    # bind 192.168.1.100 10.0.0.1
+    # bind 127.0.0.1 ::1
+    #
+    # ~~~ WARNING ~~~ If the computer running Redis is directly exposed to the
+    # internet, binding to all the interfaces is dangerous and will expose the
+    # instance to everybody on the internet. So by default we uncomment the
+    # following bind directive, that will force Redis to listen only into
+    # the IPv4 loopback interface address (this means Redis will be able to
+    # accept connections only from clients running into the same computer it
+    # is running).
+    #
+    # IF YOU ARE SURE YOU WANT YOUR INSTANCE TO LISTEN TO ALL THE INTERFACES
+    # JUST COMMENT THE FOLLOWING LINE.
+    # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    # bind 127.0.0.1
+    
+    bind 0.0.0.0
+**注意：大约在69行左右，而不是在55行左右出添加：bind 0.0.0.0**
+
+找到90行左右修改`protected-mode yes`为`protected-mode no`。
+
+OK，可以远程访问了。
+
+注意，这是在测试阶段使用，生产环境记得修改。
